@@ -1,0 +1,18 @@
+ANALYSIS 02: DOMESTIC VS FOREIGN TOURIST COMPOSITION FINDINGS
+==================================================================
+
+1. Structural Dominance of Domestic Tourism:
+   - Domestic tourism constitutes the overwhelming bulk of Rajasthan's tourism volume, accounting for 99.24% (25.25 crore) of all visits in 2025.
+   - Foreign tourists accounted for 0.76% (19.45 lakh) of total visits in 2025.
+
+2. Long-term Structural Realignment:
+   - In 1990, foreign visitors comprised 10.06% of total tourist visits in Rajasthan.
+   - In 2019 (pre-pandemic), foreign share stood at 2.98% (16.06 lakh out of 5.38 crore).
+   - In the post-pandemic recovery era, while foreign tourist volumes rebounded in absolute terms (from 34,806 in 2021 to 19.45 lakh in 2025), their relative share compressed to under 1% due to the explosive surge in domestic religious, leisure, and weekend travel.
+
+3. Divergent Seasonal Dynamics:
+   - Foreign Tourism Seasonality: Exhibits extreme seasonal concentration. The peak arrival window occurs during the winter months (November to March). March recorded the highest foreign arrival count (2,80,691 visits), followed by February (2,77,272) and November (2,54,107). Arrivals drop to a minimum in June (44,492 visits) due to harsh summer heat.
+   - Domestic Tourism Seasonality: Driven by pilgrim calendars, school holidays, and monsoon leisure. Peak domestic travel occurs in December (3.08 crore) and July (2.98 crore).
+
+4. Analytical Limitations:
+   - Economic yield per tourist is not captured in volume data. Foreign tourists typically have higher average daily expenditure and longer length of stay than domestic excursionists.

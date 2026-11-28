@@ -1,0 +1,19 @@
+financial_year,budget_category,budget_estimate_lakh,revised_estimate_lakh,actual_expenditure_lakh,reporting_status,utilization_re_pct,utilization_be_pct,be_crore,re_crore,exp_crore
+2020-21,Plan (Ayojana),12076.44,8078.04,4845.38,Actuals,59.98,40.12,120.76,80.78,48.45
+2021-22,Plan (Ayojana),45644.46,19779.11,15395.26,Actuals,77.84,33.73,456.44,197.79,153.95
+2022-23,Plan (Ayojana),24613.09,30606.26,27255.91,Actuals,89.05,110.74,246.13,306.06,272.56
+2023-24,Plan (Ayojana),44783.99,41505.22,28312.15,Actuals,68.21,63.22,447.84,415.05,283.12
+2024-25,Plan (Ayojana),41652.52,22433.25,12545.81,Actuals,55.93,30.12,416.53,224.33,125.46
+2025-26,Plan (Ayojana),51705.97,,7839.36,Expenditure up to Dec 2025,,15.16,517.06,,78.39
+2020-21,Non-Plan (Ayojana Bhinn),1551.15,1321.2,1262.5,Actuals,95.56,81.39,15.51,13.21,12.62
+2021-22,Non-Plan (Ayojana Bhinn),1487.01,1373.32,1305.31,Actuals,95.05,87.78,14.87,13.73,13.05
+2022-23,Non-Plan (Ayojana Bhinn),1514.79,1567.63,1558.12,Actuals,99.39,102.86,15.15,15.68,15.58
+2023-24,Non-Plan (Ayojana Bhinn),1648.13,1765.28,1693.69,Actuals,95.94,102.76,16.48,17.65,16.94
+2024-25,Non-Plan (Ayojana Bhinn),1925.03,1908.8,1817.19,Actuals,95.2,94.4,19.25,19.09,18.17
+2025-26,Non-Plan (Ayojana Bhinn),2094.93,,1626.23,Expenditure up to Dec 2025,,77.63,20.95,,16.26
+2020-21,Promotion & Marketing,4301.43,2000.0,1056.39,Actuals (Sub-scheme of Plan),52.82,24.56,43.01,20.0,10.56
+2021-22,Promotion & Marketing,4713.04,3561.74,1522.1,Actuals (Sub-scheme of Plan),42.73,32.3,47.13,35.62,15.22
+2022-23,Promotion & Marketing,9762.54,7384.54,7004.87,Actuals (Sub-scheme of Plan),94.86,71.75,97.63,73.85,70.05
+2023-24,Promotion & Marketing,9600.04,6153.31,4333.86,Actuals (Sub-scheme of Plan),70.43,45.14,96.0,61.53,43.34
+2024-25,Promotion & Marketing,10000.0,9865.01,6810.6,Actuals (Sub-scheme of Plan),69.04,68.11,100.0,98.65,68.11
+2025-26,Promotion & Marketing,12000.0,,4128.52,Expenditure up to Dec 2025,,34.4,120.0,,41.29

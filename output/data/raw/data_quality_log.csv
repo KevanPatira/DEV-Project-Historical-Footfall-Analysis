@@ -1,0 +1,11 @@
+dataset,issue_category,description,status
+tourist_arrivals_historical,Reporting cutoff,2025 includes 12 full calendar months. Matches Appendix I total exactly.,Verified
+tourist_arrivals_monthly,Rounding / component sum,"Sum of monthly domestic (25,25,03,432) and foreign (19,45,068) equals total (25,44,48,500) exactly.",Verified
+tourist_arrivals_district,District coverage,Contains all 41 administrative districts. Sum of 41 districts equals statewide total exactly.,Verified
+foreign_tourist_india_rajasthan,Provisional marker,India FTA 2025 is provisional through Sept 2025 from Ministry of Tourism quarterly snapshot.,Flagged
+tourism_budget_expenditure,Provisional figures,2025-26 budget expenditure is recorded through December 2025 (9 months). RE is not finalized in table.,Flagged
+tourism_schemes_budget,Token allocations,Several minor budget heads have nominal Rs 0.01 lakh (token provision) for budget accounting.,Documented
+tourist_destinations,Estimated ranges,Mela visitors are official estimates provided in ranges (e.g. 40-50 Lakh); converted to midpoints for ranking.,Documented
+accommodation_data,Operational status,"RTDC has 75 properties but 38 are closed, 7 on lease/license, and 30 operated by the corporation.",Verified
+tourism_events,Location consistency,Some multi-city events (e.g. Ghoomar Mahotsav) list 7 divisions simultaneously.,Documented
+tourist_assistance_services,Cadre composition,"Out of 250 personnel, 234 are security guards deployed through REXCO; 19 districts covered.",Verified

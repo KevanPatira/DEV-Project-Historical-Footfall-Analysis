@@ -1,0 +1,18 @@
+ANALYSIS 01: TOURIST ARRIVAL GROWTH FINDINGS
+=====================================================
+
+1. Overall Trajectory and Milestones:
+   - Over the 55-year period (1971-2025), total tourist visits in Rajasthan expanded from 9.23 lakh (0.092 crore) in 1971 to 25.44 crore in 2025, representing an extraordinary compound expansion.
+   - In calendar year 2025, total tourist visits reached 25,44,48,500 compared to 23,21,56,605 in 2024, recording an absolute increase of 2,22,91,895 visits (+9.60% YoY growth).
+
+2. Domestic vs Foreign Divergence in 2025:
+   - Domestic arrivals drove the entirety of net growth: increasing from 23,00,84,198 in 2024 to 25,25,03,432 in 2025 (+2,24,19,234 visits, or +9.74%).
+   - Foreign tourist visits contracted slightly: decreasing from 20,72,407 in 2024 to 19,45,068 in 2025 (-1,27,339 visits, or -6.14%).
+
+3. Peak Volatility and Historical Shifts:
+   - Highest Single-Year Percentage Increase: Year 2022 experienced a +393.68% surge (total visits rebounded from 2.20 crore in 2021 to 10.87 crore in 2022) following lifting of pandemic restrictions.
+   - Largest Single-Year Percentage Contraction: Year 2020 witnessed a catastrophic collapse of -71.09% (falling from 5.38 crore in 2019 to 1.56 crore in 2020).
+
+4. Analytical Limitations:
+   - Data reflects recorded 'tourist visits' rather than unique individual persons. A visitor traveling across Jaipur, Jodhpur, and Udaipur is recorded at each destination reception centre or police checkpoint.
+   - Methodological updates occurred post-2021 in counting mechanisms across newly established tourist registration desks.

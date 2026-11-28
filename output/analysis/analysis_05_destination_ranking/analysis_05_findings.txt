@@ -1,0 +1,39 @@
+ANALYSIS 05: DESTINATION POPULARITY RANKING FINDINGS
+=====================================================
+
+1. Statewide Overall Destination Rankings (2025 Recorded Visits):
+   - Rank 1: Sikar — 3.09 Crore visits (12.13% of state total). Driven predominantly by pilgrims to Shri Khatu Shyamji and Jeenmata temples.
+   - Rank 2: Ajmer — 2.66 Crore visits (10.45% of state total). Driven by Dargah Sharif (Ajmer Urs) and the Brahma Temple / Pushkar Fair.
+   - Rank 3: Chittorgarh — 2.53 Crore visits (9.95% of state total). Driven by Sanwalia Seth Mandir (Mandaphiya) and Chittorgarh Fort.
+   - Rank 4: Jaisalmer — 2.20 Crore visits (8.64% of state total). Driven by Baba Ramdevji Fair (Ramdevra) and Desert heritage tourism.
+   - Rank 5: Jaipur — 1.79 Crore visits (7.04% of state total). Heritage city, cultural monuments, and international gateway.
+   - Rank 6: Deeg — 1.53 Crore visits (6.03% of state total). Heavy pilgrimage flow from Govardhan Parikrama / Poonchhari ka Lautha.
+   - Rank 7: Sawai Madhopur — 1.49 Crore visits (5.87% of state total). Ranthambore Tiger Reserve and Trinetra Ganesh temple.
+   - Rank 8: Sirohi (Mount Abu) — 1.20 Crore visits (4.72% of state total). Only hill station, Dilwara Jain temples, and Ambaji corridor.
+   - Rank 9: Udaipur — 1.13 Crore visits (4.46% of state total). Lake city, heritage, luxury destination.
+   - Rank 10: Karauli — 1.08 Crore visits (4.24% of state total). Major pilgrimage to Kaila Devi and Shri Mahavirji.
+   * Cumulative Concentration: The Top 5 districts account for 48.2% of all tourist visits in Rajasthan; the Top 10 account for 73.5%.
+
+2. Foreign Tourist Hub Specialization:
+   - Foreign tourists concentrate in a completely different geography than domestic travelers:
+     * Rank 1 in Foreign Visits: Jaipur — 5,60,249 foreign visits (28.80% of total foreign visitors in Rajasthan).
+     * Rank 2 in Foreign Visits: Udaipur — 4,70,971 foreign visits (24.21% of state foreign total).
+     * Rank 3 in Foreign Visits: Jodhpur — 1,89,454 foreign visits (9.74%).
+     * Rank 4 in Foreign Visits: Jaisalmer — 1,53,716 foreign visits (7.90%).
+     * Rank 5 in Foreign Visits: Dausa (Abhaneri) — 83,505 foreign visits (4.29%).
+     * Rank 6 in Foreign Visits: Ajmer (Pushkar) — 81,618 foreign visits (4.20%).
+   - Just two districts (Jaipur and Udaipur) capture over 53.0% of all international tourists visiting the state.
+
+3. Religious Destination Pilgrimage Rankings (Mela Authority):
+   - Mega Pilgrimages (Estimated 40-50 Lakh annual devotees each):
+     * Shri Khatu Shyamji Temple (Sikar)
+     * Baba Ramdevji Temple, Ramdevra (Jaisalmer)
+     * Salasar Balaji (Churu)
+     * Mehandipur Balaji (Dausa)
+     * Sanwalia Seth Temple (Chittorgarh)
+     * Poonchhari ka Lautha (Bharatpur/Deeg)
+     * Shri Nathdwara Ji (Rajsamand)
+   - Major Traditional Fairs: International Pushkar Mela (35 Lakh annual footfall), Urs Ajmer (25-30 Lakh), Kaila Devi Mela (25-30 Lakh), Gogamedi Mela (25 Lakh).
+
+4. Analytical Limitations:
+   - Crucial Distinction: District arrival figures are recorded observation counts from tourist reception centres and police stations. Religious fair numbers are administrative estimates in ranges compiled by the Mela Authority for crowd management. They cannot be directly summed or conflated.

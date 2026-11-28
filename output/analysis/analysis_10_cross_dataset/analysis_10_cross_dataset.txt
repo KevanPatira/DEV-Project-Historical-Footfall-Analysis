@@ -1,0 +1,22 @@
+ANALYSIS 10: CROSS-DATASET TOURISM INSIGHTS FINDINGS
+======================================================
+
+1. Tourist Safety Deployment Alignment (TAF Strength vs Inflow Demand):
+   - Strong Strategic Alignment with Foreign Tourism: A statistically robust positive correlation (r = 0.76) exists between district foreign tourist arrivals and TAF personnel deployment. The state's primary deployment cluster—Jaipur (93), Jaisalmer (21), Ajmer (15), Jodhpur (13), and Udaipur (11)—precisely mirrors the primary foreign tourist circuit.
+   - Domestic Pilgrimage Under-Coverage: Conversely, correlation between TAF strength and total district visits (including domestic pilgrimage) is substantially weaker (r = 0.27). Districts hosting immense domestic pilgrimage volumes like Sikar (3.09 Cr visits) have only 5 TAF personnel; Chittorgarh (2.53 Cr visits) has 10 personnel; and Deeg (1.53 Cr visits) has 0 dedicated TAF personnel.
+   - Policy Insight: The Tourist Assistance Force is currently configured as a specialized foreign/heritage tourist support unit rather than a mass-pilgrimage crowd security force (which relies primarily on district police and temple trust security).
+
+2. Event Programming vs Foreign Inflow Seasonality:
+   - High Synchronization: Monthly event scheduling correlates strongly with foreign tourist demand (r = 0.79).
+   - The Tourism Department schedules its major international and folk festivals (Maru Mahotsav, Beneshwar, World Music Festival, IIFA, Elephant/Holi, Pushkar Fair) during the exact winter window (November-March) when foreign visitor volumes are at their global peak.
+   - During the summer lull (May-June), scheduled state events drop to near zero, conserving promotional expenditure when tourist appetite is constrained by climate.
+
+3. Tourism Plan Expenditure vs Tourist Flow Growth (2020-2024):
+   - Over the post-COVID recovery period (2020 to 2024), state tourism plan expenditure increased from ₹48.45 crore to ₹125.46 crore (+158.9%), while tourist arrivals grew from 1.56 crore to 23.22 crore (+1,388%).
+   - Confounding Factors & Causal Warning: It would be mathematically erroneous to conclude that increased state spending 'caused' the 14-fold surge in visitors. The massive visitor resurgence was primarily driven by nationwide post-pandemic travel release ('revenge tourism'), expanded highway infrastructure, and surging domestic temple pilgrimage, independent of state promotional spending.
+
+4. List of Additional Data Required for Stronger Research:
+   - Ticketed monument entry revenue figures to calculate commercial return on marketing outlays.
+   - Average tourist length of stay and daily expenditure breakdowns across domestic and foreign segments.
+   - District-level private hotel inventory and room night capacity to compute actual bed supply vs occupancy.
+   - Gate receipts or electronic turnstile footfall counts for major festivals to assess direct event attendance.

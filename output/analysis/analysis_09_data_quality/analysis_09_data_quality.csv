@@ -1,0 +1,11 @@
+dataset_name,record_count,column_count,missing_values,completeness_pct,verification_status
+page_inventory,80,6,0,100.0,100% Verified against PDF
+tourist_arrivals_historical,55,9,3,99.39,100% Verified against PDF
+tourist_arrivals_monthly,12,11,0,100.0,100% Verified against PDF
+tourist_arrivals_district,41,13,0,100.0,100% Verified against PDF
+tourism_budget_expenditure,18,8,6,95.83,100% Verified against PDF
+tourism_schemes_budget,44,9,35,91.16,100% Verified against PDF
+tourist_destinations,48,11,39,92.61,100% Verified against PDF
+accommodation_data,6,6,0,100.0,100% Verified against PDF
+tourism_events,103,8,0,100.0,100% Verified against PDF
+tourist_assistance_services,19,10,0,100.0,100% Verified against PDF

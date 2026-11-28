@@ -1,0 +1,18 @@
+ANALYSIS 03: TOURISM BUDGET TRENDS FINDINGS
+============================================
+
+1. Plan Budget Trends (Development & Capital Works):
+   - Dramatic Expansion: Plan budget allocations expanded sharply from ₹120.76 crore in 2020-21 to a peak of ₹517.06 crore in 2025-26, representing a more than fourfold increase in state funding priority for tourism infrastructure and promotion.
+   - Peak Allocation: FY 2025-26 recorded the highest budget estimate at ₹51,705.97 lakh (₹517.06 crore), driven by Special Assistance to States for Capital Investment (SASCI) capital outlays and RTICF funds.
+   - Peak Actual Spending: FY 2023-24 recorded the highest completed actual expenditure at ₹28,312.15 lakh (₹283.12 crore), compared to ₹48.45 crore in 2020-21.
+
+2. Non-Plan Budget Trends (Establishment & Operational Costs):
+   - Non-plan budget exhibits steady, inflationary growth: rising from ₹15.51 crore (expenditure ₹12.63 crore) in 2020-21 to ₹20.95 crore (BE) in 2025-26.
+   - Establishment spending is dominated by salaries (संवेतन), which accounted for ₹15.84 crore out of ₹18.17 crore total non-plan expenditure in 2024-25 (87.2% of establishment outlay).
+
+3. Budget Revision Volatility:
+   - In FY 2024-25, the Plan Budget Estimate of ₹416.53 crore was sharply slashed at Revised Estimate (RE) stage to ₹224.43 crore (-46.1% downward revision), against which actual expenditure reached ₹125.46 crore.
+   - Similar revision compression occurred in FY 2021-22 (BE ₹456.44 crore reduced to RE ₹197.79 crore).
+
+4. Analytical Limitations:
+   - FY 2025-26 actual expenditure reflects only 9 months (April 1 to December 31, 2025: ₹78.39 crore against ₹517.06 crore BE). It must not be compared directly to 12-month full-year totals without acknowledging the cutoff.

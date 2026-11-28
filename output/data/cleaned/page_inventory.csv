@@ -1,0 +1,81 @@
+﻿pdf_page_number,section_or_table_title,data_category,reporting_period,extraction_method,extraction_confidence
+1,Front Cover,Metadata / Cover,2025-26,Manual Inspection,High
+2,Policy Release Photo (Tourism Policy 2025 & Film Policy 2025),Visual Documentation,2025,Manual Inspection,High
+3,Title Page / Inner Cover,Metadata,2025-26,Manual Inspection,High
+4,Rajasthan Day 2025 Cultural Program Photos,Visual Documentation,2025,Manual Inspection,High
+5,Ghoomar Festival 2025 Photos,Visual Documentation,2025,Manual Inspection,High
+6,RTM 2025 & WTM London Photos,Visual Documentation,2025,Manual Inspection,High
+7,"Anukramanika (Table of Contents - Sections 1-16, Appendices I-V)",Document Structure,2025-26,Manual Inspection,High
+8,Abhaneri Festival 2025 Photos,Visual Documentation,2025,Manual Inspection,High
+9,Chapter 1: Tourism Overview (Report Page 1),Overview Narrative,2025-26,Manual Inspection,High
+10,Chapter 1: Tourism Overview Continued (Report Page 2),Overview Narrative,2025-26,Manual Inspection,High
+11,Chapter 1: Tourism Overview Continued (Report Page 3),Overview Narrative,2025-26,Manual Inspection,High
+12,"Chapter 2: Dept Profile, Organization & Functions (Report Page 4)",Organizational Structure,2025-26,Manual Inspection,High
+13,Chapter 2: Organizational Setup / Staff Structure (Report Page 5),Administration,2025-26,Manual Inspection,High
+14,Chapter 2: Cadre Strength & Staffing (Report Page 6),Administration,2025-26,Manual Inspection,High
+15,"Chapter 2: RTI, Citizen Charter & Public Grievance (Report Page 7)",Governance,2025-26,Manual Inspection,High
+16,Chapter 2: Functions & Activities Continued (Report Page 8),Governance,2025-26,Manual Inspection,High
+17,Chapter 2: Field Offices & Reception Centres (Report Page 9),Administration,2025-26,Manual Inspection,High
+18,Chapter 3: Tourism Budget - Plan & Non-Plan Budget 2020-21 to 2025-26 (Report Page 10),Budget & Financials,2020-21 to 2025-26,Manual & OCR Extraction,High
+19,Chapter 3: Scheme-wise Plan Budget 2024-25 & 2025-26 Part 1 (Report Page 11),Budget & Schemes,2024-25 to 2025-26,Manual & OCR Extraction,High
+20,Chapter 3: Scheme-wise Plan Budget 2024-25 & 2025-26 Part 2 (Report Page 12),Budget & Schemes,2024-25 to 2025-26,Manual & OCR Extraction,High
+21,Chapter 3: Non-Plan Budget & Monument Illumination (Report Page 13),Budget & Financials,2020-21 to 2025-26,Manual & OCR Extraction,High
+22,Chapter 4: Tourist Statistics Overview (Report Page 14),Tourist Statistics,2024-2025,Manual & OCR Extraction,High
+23,Chapter 4: Tourist Arrival Charts (Monthly & Quarterly DTV/FTV) (Report Page 15),Tourist Statistics Charts,2024-2025,Manual & OCR Extraction,High
+24,Chapter 5: Destination Development - State Schemes (RTICF) (Report Page 16),Infrastructure & Schemes,2025-26,Manual & OCR Extraction,High
+25,Chapter 6: Central Schemes - SASCI & Swadesh Darshan 2.0 (Report Page 17),Infrastructure & Central Projects,2024-2025,Manual & OCR Extraction,High
+26,"Chapter 7: Tourism Promotion, Marketing & Publicity Budget (Report Page 18)",Marketing & Budget,2020-21 to 2025-26,Manual & OCR Extraction,High
+27,"Chapter 7: Promotion Activities - GITB, RTM, Ads (Report Page 19)",Marketing & Events,2025-26,Manual Inspection,High
+28,Chapter 7: Domestic & International Travel Marts (Report Page 20),Marketing & Events,2025,Manual Inspection,High
+29,Chapter 7: Media Campaigns & Digital Marketing (Report Page 21),Marketing,2025,Manual Inspection,High
+30,Chapter 7: Public Relations & Social Media Handle Metrics (Report Page 22),Marketing,2025,Manual Inspection,High
+31,Chapter 7: Print & Electronic Publicity (Report Page 23),Marketing,2025,Manual Inspection,High
+32,"Chapter 8: Fairs, Festivals & Cultural Events Table Part 1 (Items 1-10) (Report Page 24)",Events Calendar,2025,Manual & OCR Extraction,High
+33,"Chapter 8: Fairs, Festivals & Cultural Events Table Part 2 (Items 11-46) (Report Page 25)",Events Calendar,2025,Manual & OCR Extraction,High
+34,"Chapter 8: Fairs, Festivals & Cultural Events Table Part 3 (Items 47-76) (Report Page 26)",Events Calendar,2025,Manual & OCR Extraction,High
+35,"Chapter 8: Fairs, Festivals & Cultural Events Table Part 4 (Items 77-103) (Report Page 27)",Events Calendar,2025,Manual & OCR Extraction,High
+36,Chapter 9: Investment Promotion in Tourism (Report Page 28),Investment Policy,2024-2025,Manual Inspection,High
+37,Chapter 9: Tourism Sector Incentives & RIPS (Report Page 29),Investment Policy,2024-2025,Manual Inspection,High
+38,Chapter 9: Project Approvals & Single Window (Report Page 30),Investment Policy,2024-2025,Manual Inspection,High
+39,Chapter 9: Heritage Hotel Regularization & Conversions (Report Page 31),Accommodation Policy,2024-2025,Manual Inspection,High
+40,Chapter 9: Guest House Scheme & Rural Tourism (Report Page 32),Accommodation Policy,2024-2025,Manual Inspection,High
+41,"Chapter 10: Acts, Policies, Guidelines & Regulations (Report Page 33)",Policy & Legal,2025,Manual Inspection,High
+42,Chapter 11: Hospitality & Familiarization (FAM) Tours (Report Page 34),Visitor Relations,2025,Manual Inspection,High
+43,Chapter 12: RITMAN Institute Activities (Report Page 35),Training & Capacity,2025,Manual Inspection,High
+44,Chapter 13: Travel Agent & Guide Recognition/Renewal (Report Page 36),Industry Regulation,2025,Manual Inspection,High
+45,Chapter 14: Information Technology & Digital Portals (Report Page 37),IT & E-Governance,2025,Manual Inspection,High
+46,Chapter 15: Tourist Assistance Force (TAF) Deployment in 19 Districts (Report Page 38),Visitor Safety & Support,2024-2025,Manual & OCR Extraction,High
+47,"Chapter 15: TAF Operations, Tout Prosecution & Training (Report Page 39)",Visitor Safety & Enforcement,2022-23 to 2025-26,Manual & OCR Extraction,High
+48,Chapter 16: Human Resource Development & Hotel Institutes (Report Page 40),Skill Development,2024-2025,Manual Inspection,High
+49,Chapter 16: SIHM & FCI Training Statistics (Report Page 41),Skill Development,2024-2025,Manual Inspection,High
+50,Chapter 16: Guide Training Programs (Report Page 42),Skill Development,2024-2025,Manual Inspection,High
+51,Chapter 16: Capacity Building Programs (Report Page 43),Skill Development,2024-2025,Manual Inspection,High
+52,Chapter 16: Training Center Performance (Report Page 44),Skill Development,2024-2025,Manual Inspection,High
+53,Chapter 16: Artisan & Hospitality Training (Report Page 45),Skill Development,2024-2025,Manual Inspection,High
+54,Chapter 16: Institutional Performance Summary (Report Page 46),Skill Development,2024-2025,Manual Inspection,High
+55,Chapter 16: Training Outlay & Outcomes (Report Page 47),Skill Development,2024-2025,Manual Inspection,High
+56,Chapter 16: Food Craft Institute Jodhpur/Ajmer (Report Page 48),Skill Development,2024-2025,Manual Inspection,High
+57,Chapter 16: Concluding HRD Operations (Report Page 49),Skill Development,2024-2025,Manual Inspection,High
+58,"Chapter (B): RTDC Ltd - Units, Accommodation Capacity & Occupancy (Report Page 50)",Accommodation & PSU,2020-21 to 2025-26,Manual & OCR Extraction,High
+59,Chapter (B): RTDC IMFL Shops & Tour Packages (Report Page 51),PSU Operations & Revenue,2021-22 to 2025-26,Manual & OCR Extraction,High
+60,"Chapter (B): RTDC Sound & Light Shows (Kumbhalgarh & Chittorgarh), Palace on Wheels (Report Page 52)",PSU Attractions & Luxury Train,2022-23 to 2025-26,Manual & OCR Extraction,High
+61,Chapter (B): RTDC Web Portal & Booking Policies (Report Page 53),PSU Policy,2025,Manual Inspection,High
+62,Chapter (B): RTDC Segment-wise Financial Turnover & Expenditure (Report Page 54),PSU Financial Performance,2024-25 to 2025-26,Manual & OCR Extraction,High
+63,Chapter (C): Rajasthan State Hotel Corporation Ltd (RSHCL) Financials (Report Page 55),Accommodation & PSU,2024-25 to 2025-26,Manual & OCR Extraction,High
+64,Chapter (D): Rajasthan State Mela Authority Composition (Report Page 56),Mela Administration,2025,Manual & OCR Extraction,High
+65,Chapter (D): Mela Authority Category 'A' Fairs (Registered & Unregistered) (Report Page 57),Religious Tourism & Fairs,2025,Manual & OCR Extraction,High
+66,Chapter (D): Mela Authority Category 'B' Fairs (Registered & Unregistered) (Report Page 58),Religious Tourism & Fairs,2025,Manual & OCR Extraction,High
+67,Chapter (D): Mela Authority Category 'C' Fairs - Registered Part 1 (Report Page 59),Religious Tourism & Fairs,2025,Manual & OCR Extraction,High
+68,Chapter (D): Mela Authority Category 'C' Fairs - Unregistered Part 1 (Report Page 60),Religious Tourism & Fairs,2025,Manual & OCR Extraction,High
+69,Chapter (D): Mela Authority Category 'C' Fairs - Unregistered Part 2 (Report Page 61),Religious Tourism & Fairs,2025,Manual & OCR Extraction,High
+70,Chapter (D): Mela Authority Achievements & Crowd Management (Report Page 62),Governance,2025-26,Manual Inspection,High
+71,Appendix I: Monthly Tourist Visits (DTV/FTV) 2024 vs 2025 (Report Page 63),Tourist Statistics Monthly,2024-2025,Manual & OCR Extraction,High
+72,Appendix II: District-wise Tourist Visits 2024 vs 2025 Part 1 (Districts 1-23) (Report Page 64),Tourist Statistics District,2024-2025,Manual & OCR Extraction,High
+73,Appendix II: District-wise Tourist Visits 2024 vs 2025 Part 2 (Districts 24-41) (Report Page 65),Tourist Statistics District,2024-2025,Manual & OCR Extraction,High
+74,Appendix III: Historical Tourist Visits 1971 to 2001 (Report Page 66),Tourist Statistics Historical,1971-2001,Manual & OCR Extraction,High
+75,Appendix III: Historical Tourist Visits 2002 to 2025 (Report Page 67),Tourist Statistics Historical,2002-2025,Manual & OCR Extraction,High
+76,Appendix IV: Foreign Tourist Arrivals India (FTA) vs Rajasthan (FTV) 1990 to 2025 (Report Page 68),Tourist Statistics Comparative,1990-2025,Manual & OCR Extraction,High
+77,Appendix V: Monthly Foreign Tourist Arrivals India vs Rajasthan 2024 vs 2025 (Report Page 69),Tourist Statistics Comparative Monthly,2024-2025,Manual & OCR Extraction,High
+78,Photo Page: Kumbhalgarh Fort Overview (Report Page 70),Visual Documentation,2025,Manual Inspection,High
+79,Back Matter / Scenic Photo,Visual Documentation,2025-26,Manual Inspection,High
+80,Back Cover,Metadata / Cover,2025-26,Manual Inspection,High

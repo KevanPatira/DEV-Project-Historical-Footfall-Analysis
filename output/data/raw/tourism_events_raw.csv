@@ -1,0 +1,104 @@
+event_id,event_name,location_district,start_date,end_date,month,event_type
+1,Abhyutthanam Welfare Foundation,Jaipur,2025-01-04,2025-01-05,January,Sponsored partnership
+2,Irrfan Theatre Festival,Jaipur,2025-01-06,2025-01-08,January,Sponsored partnership
+3,Cultural Diaries - Albert Hall,Jaipur,2025-01-10,2025-01-11,January,Cultural program
+4,Camel Festival,Bikaner,2025-01-10,2025-01-12,January,Traditional festival
+5,Women & Child Dev Chintan Shivir,Udaipur,2025-01-10,2025-01-12,January,Cultural support
+6,Kite Festival (Patang Mahotsav),Jaipur,2025-01-14,2025-01-14,January,Traditional festival
+7,Mahi Mahotsav,Banswara,2025-01-27,2025-01-30,January,Regional festival
+8,Sawai Madhopur Foundation Day,Sawai Madhopur,2025-01-19,2025-01-20,January,Foundation day
+9,IIFA Awards Press Conference,Mumbai,2025-01-24,2025-01-24,January,Promotion event
+10,Cultural Diaries - Albert Hall,Jaipur,2025-01-24,2025-01-25,January,Cultural program
+11,Sambhar Festival,"Sambhar, Jaipur",2025-01-24,2025-01-28,January,Regional festival
+12,Bharat Parv,New Delhi,2025-01-25,2025-01-31,January,National event
+13,Nagaur Fair,Nagaur,2025-02-03,2025-02-06,February,Traditional cattle fair
+14,Cultural Diaries - Albert Hall,Jaipur,2025-02-07,2025-02-08,February,Cultural program
+15,Udaipur World Music Festival,Udaipur,2025-02-07,2025-02-09,February,Music festival
+16,Surajkund Crafts Mela,Haryana,2025-02-07,2025-02-23,February,National craft fair
+17,Beneshwar Fair,Dungarpur,2025-02-08,2025-02-12,February,Tribal fair
+18,Maru Mahotsav (Desert Festival),Jaisalmer,2025-02-09,2025-02-12,February,Major state festival
+19,Vedaranya Heritage & Healing Festival,Sikar,2025-02-13,2025-02-17,February,Sponsored partnership
+20,Jalore Mahotsav,Jalore,2025-02-15,2025-02-17,February,Regional festival
+21,Bharatpur Foundation Day,Bharatpur,2025-02-19,2025-02-19,February,Foundation day
+22,Rang Rajasthan - Rang Mastane,Jaipur,2025-02-19,2025-02-23,February,Sponsored theatre
+23,Cultural Diaries - Albert Hall,Jaipur,2025-02-21,2025-02-22,February,Cultural program
+24,21 Gun Salute Concours d'Elegance,Jaipur,2025-02-21,2025-02-23,February,Vintage car rally
+25,Sambhar Holi Mahotsav,Sambhar,2025-03-07,2025-03-14,March,Seasonal celebration
+26,IIFA Awards Ceremony,Jaipur,2025-03-08,2025-03-09,March,Major event
+27,Fag Mahotsav - Nupur Sansthan,Jaipur,2025-03-09,2025-03-09,March,Sponsored event
+28,Brij Holi Mahotsav,Bharatpur,2025-03-09,2025-03-10,March,Traditional festival
+29,Dhulandi Mahotsav,Jaipur,2025-03-13,2025-03-13,March,Traditional festival
+30,Jodhpur Jazz & Safari,Jodhpur,2025-03-13,2025-03-14,March,Sponsored music event
+31,Dhulandi Mahotsav,Pushkar,2025-03-14,2025-03-14,March,Traditional festival
+32,Kurja Mahotsav,Jodhpur,2025-03-17,2025-03-17,March,Regional festival
+33,Prem Bhaya Mahotsav,Jaipur,2025-03-21,2025-03-23,March,Sponsored event
+34,Cultural Diaries - Albert Hall,Jaipur,2025-03-21,2025-03-22,March,Cultural program
+35,Shekhawati Utsav,Sikar,2025-03-22,2025-03-23,March,Regional festival
+36,Rajasthan Day Celebrations,Jaipur & Statewide,2025-03-30,2025-03-30,March,State festival
+37,Mahavir Ji Mela,Sawai Madhopur / Karauli,2025-04-10,2025-04-10,April,Religious fair
+38,Cultural Diaries - Albert Hall,Jaipur,2025-04-18,2025-04-19,April,Cultural program
+39,Raising Day Bharatpur,Bharatpur,2025-04-12,2025-04-12,April,Celebration
+40,IPSWWA Cultural Event,New Delhi,2025-04-26,2025-04-26,April,Out-of-state support
+41,GITB Cultural Presentation,Jaipur,2025-05-04,2025-05-04,May,Travel trade mart
+42,Summer Festival (Grishma Samaroh),Mount Abu,2025-05-17,2025-05-19,May,Seasonal festival
+43,Vande Ganga Jal Sanrakshan Abhiyan,Ajmer,2025-06-09,2025-06-09,June,Public campaign
+44,International Yoga Day,Statewide,2025-06-21,2025-06-21,June,National day
+45,Bundi Foundation Day,Bundi,2025-06-24,2025-06-24,June,Foundation day
+46,Hanumangarh Foundation Day,Hanumangarh,2025-07-12,2025-07-12,July,Foundation day
+47,Jagannath Ji Mela,Alwar,2025-07-16,2025-07-18,July,Religious fair
+48,Teej Festival,"Bikaner House, New Delhi",2025-07-23,2025-07-29,July,Publicity event
+49,Rakhi & Teej Mela (Laghu Udyog Bharti),Jaipur,2025-07-26,2025-07-28,July,Craft support
+50,Teej Mahotsav,Jaipur,2025-07-27,2025-07-28,July,Traditional festival
+51,Teej Mela - Pundrik Park,Jaipur,2025-07-27,2025-07-28,July,Traditional fair
+52,Meera Mahotsav,"Merta, Ajmer/Nagaur",2025-07-30,2025-08-06,July-August,Cultural festival
+53,Khairthal-Tijara Foundation Day,Alwar/Tijara,2025-08-07,2025-08-07,August,Foundation day
+54,CM Residence Music Program,Jaipur,2025-08-09,2025-08-09,August,Special event
+55,Veer Tejaji Mela,"Parbatsar, Nagaur/Ajmer",2025-08-11,2025-08-11,August,Traditional fair
+56,Kajli Teej Utsav,Bundi,2025-08-12,2025-08-13,August,Traditional festival
+57,State Banquet Cultural Presentation,New Delhi,2025-08-19,2025-08-19,August,State banquet
+58,National Statistical Office 75th Year,Jaipur,2025-08-20,2025-08-20,August,Commemorative
+59,National Space Day Celebration,Jaipur,2025-08-23,2025-08-23,August,National day
+60,Dahar Sen Jayanti,Ajmer,2025-08-25,2025-08-25,August,Commemorative
+61,Gogamedi Mela,Bikaner/Hanumangarh,2025-08-30,2025-08-31,August,Religious fair
+62,Baba Ramdev Mela,Jaisalmer,2025-09-02,2025-09-02,September,Major religious fair
+63,Diggi Kalyan Ji Mela,Tonk,2025-09-03,2025-09-03,September,Religious fair
+64,Cultural Diaries Anhad - Begum Parveen Sultana,Jaipur,2025-09-05,2025-09-05,September,Classical concert
+65,Rajasthan Domestic Travel Mart (RDTM),Jaipur,2025-09-12,2025-09-14,September,Trade mart
+66,Judicial Officers Tour Cultural Event,Sawai Madhopur,2025-09-12,2025-09-13,September,Cultural support
+67,Abhaneri Mahotsav,Dausa,2025-09-26,2025-09-27,September,Heritage festival
+68,World Tourism Day - Anwar Khan Manganiyar,"Abhaneri, Dausa",2025-09-27,2025-09-27,September,World Tourism Day
+69,Kota Dussehra Mela,Kota,2025-10-02,2025-10-17,October,Major festival
+70,Meera Mahotsav,Chittorgarh,2025-10-05,2025-10-07,October,Cultural festival
+71,Marwar Mahotsav,Jodhpur,2025-10-06,2025-10-07,October,Regional festival
+72,Thar Mahotsav,Barmer,2025-10-08,2025-10-09,October,Regional festival
+73,Deeg Mahotsav,Bharatpur/Deeg,2025-10-10,2025-10-10,October,Heritage festival
+74,Cultural Diaries Anhad - Ustad Shujaat Khan,Jaipur,2025-10-11,2025-10-11,October,Classical concert
+75,State Tourism Ministers Conference,Udaipur,2025-10-14,2025-10-14,October,National conference
+76,PM Kisan Samman Beneficiary Meet,Bharatpur,2025-10-18,2025-10-18,October,Cultural support
+77,India Day Celebration LBSNAA,Mussoorie,2025-10-18,2025-10-19,October,Out-of-state support
+78,Sri Ganganagar Foundation Day,Bikaner/Sri Ganganagar,2025-10-25,2025-10-25,October,Foundation day
+79,Pushkar Fair,Ajmer,2025-10-30,2025-11-05,October-November,Major international fair
+80,Rashtriya Ekta Diwas,Jaipur,2025-10-31,2025-10-31,October,National day
+81,Vagad Mahotsav,Dungarpur,2025-11-01,2025-11-03,November,Tribal festival
+82,Chandrabhaga Mela,Jhalawar,2025-11-04,2025-11-06,November,Traditional fair
+83,Cultural Diaries Anhad - Pandit Ulhas Kashalkar,Jaipur,2025-11-08,2025-11-08,November,Classical concert
+84,Bundi Mahotsav,Bundi,2025-11-08,2025-11-10,November,Heritage festival
+85,Ghoomar Mahotsav,"Bikaner, Jaipur, Ajmer, Bharatpur, Jodhpur, Udaipur, Kota",2025-11-19,2025-11-19,November,Multi-district festival
+86,Jaipur Dance Conclave,Jaipur,2025-11-22,2025-11-23,November,Dance festival
+87,Matsya Mela,Alwar,2025-11-25,2025-11-27,November,Regional festival
+88,Kolayat Fair,Bikaner,2025-11-27,2025-11-28,November,Religious fair
+89,Kumbhalgarh Festival,Rajsamand,2025-12-01,2025-12-03,December,Heritage festival
+90,Pravasi Rajasthani Divas,Jaipur,2025-12-10,2025-12-10,December,Diaspora event
+91,Khetri Virasat Divas,Jhunjhunu,2025-12-12,2025-12-12,December,Heritage festival
+92,Supreme Court Judges Cultural Event,Jaisalmer,2025-12-12,2025-12-14,December,Cultural support
+93,Cultural Diaries Anhad - Pt Ritesh & Rajnish Mishra,Jaipur,2025-12-13,2025-12-13,December,Classical concert
+94,Heritage Daur,Jaipur,2025-12-14,2025-12-14,December,Heritage event
+95,State Govt 2nd Year Exhibition,JKK Jaipur,2025-12-15,2025-12-18,December,Exhibition
+96,Ranakpur Jawai Bandh Festival,Pali,2025-12-21,2025-12-22,December,Eco-tourism festival
+97,Mangarh Dham Mela,Banswara,2025-12-22,2025-12-23,December,Tribal memorial fair
+98,Maharaja Surajmal Memorial,Bharatpur,2025-12-24,2025-12-25,December,Commemorative
+99,Banas Mahotsav,Tonk,2025-12-24,2025-12-25,December,River festival
+100,Kala Mahotsav - Nanhe Kalakar,Jaipur,2025-12-24,2025-12-25,December,Children arts
+101,Kurja Mahotsav,Phalodi,2025-12-26,2025-12-27,December,Bird festival
+102,Sambhar Mahotsav,"Sambhar, Jaipur",2025-12-27,2025-12-31,December,Lake festival
+103,Winter Festival (Sharad Mahotsav),"Mount Abu, Sirohi",2025-12-29,2025-12-30,December,Seasonal festival

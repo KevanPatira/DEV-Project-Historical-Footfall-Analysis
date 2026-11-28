@@ -1,0 +1,20 @@
+s_no,district_unit,coordinator,supervisor,steno_pa,clerk,security_guards,total_strength
+1,Jaipur,1,4,1,1,86,93
+2,Jodhpur,0,1,0,0,12,13
+3,Jaisalmer,0,1,0,0,20,21
+4,Bharatpur,0,1,0,0,7,8
+5,Chittorgarh,0,1,0,0,9,10
+6,Bikaner,0,1,0,0,8,9
+7,Mount Abu (Sirohi),0,1,0,0,9,10
+8,Sawai Madhopur,0,0,0,0,6,6
+9,Ajmer-Pushkar,0,1,0,0,14,15
+10,Bundi,0,0,0,0,5,5
+11,Jhalawar,0,0,0,0,5,5
+12,Alwar,0,0,0,0,8,8
+13,Kota,0,0,0,0,6,6
+14,Dausa (Abhaneri),0,0,0,0,6,6
+15,Udaipur,0,1,0,0,10,11
+16,Jhunjhunu,0,1,0,0,8,9
+17,Sikar,0,0,0,0,5,5
+18,Churu (Salasar),0,0,0,0,5,5
+19,Rajsamand (Nathdwara),0,0,0,0,5,5
