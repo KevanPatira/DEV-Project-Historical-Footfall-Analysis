@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Rajasthan Tourism Data Extraction and Exploratory Analysis
 
 An end-to-end, reproducible Python data analytics and reporting project analyzing government tourism data extracted from the official publication **`Pragati Prativedan 2025–26`** (Department of Tourism, Government of Rajasthan).
@@ -123,3 +124,6 @@ python src/analysis_01_tourist_growth.py; python src/analysis_02_tourist_composi
 ## 5. Traceability and Grounding Guarantee
 
 Every figure in this repository is strictly grounded in the official publication *Pragati Prativedan 2025–26*. Data citations, original Hindi headings, and exact PDF page references are catalogued in `output/Rajasthan_Tourism_Data.xlsx` under the `Source_References` and `Data_Dictionary` worksheets.
+=======
+# DEV-Project
+>>>>>>> d63aac4230cde0d452b4b625c27eb90c1ead56c7
