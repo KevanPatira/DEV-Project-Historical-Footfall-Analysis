@@ -1,12 +1,12 @@
 unit_type,operated_by_corporation,on_lease_license,closed_units,total_units,operational_share_pct,closed_share_pct
 Hotels,25,0,14,39,64.1,35.9
 Motels,2,0,16,18,11.11,88.89
-Cafeteria,1,3,4,8,12.5,50.0
-Yatrika,0,0,3,3,0.0,100.0
-Janta Awas Griha,0,0,1,1,0.0,100.0
-Palace on Wheels,0,1,0,1,0.0,0.0
-Central Vista New Delhi,0,1,0,1,0.0,0.0
-Transport Unit,1,0,0,1,100.0,0.0
-Gandhi Vatika Jaipur,0,1,0,1,0.0,0.0
-Mavtha Cafeteria Amber,0,1,0,1,0.0,0.0
-Package Tour Unit,1,0,0,1,100.0,0.0
+Cafeteria,1,3,4,8,12.5,50
+Yatrika,0,0,3,3,0,100
+Janta Awas Griha,0,0,1,1,0,100
+Palace on Wheels,0,1,0,1,0,0
+Central Vista New Delhi,0,1,0,1,0,0
+Transport Unit,1,0,0,1,100,0
+Gandhi Vatika Jaipur,0,1,0,1,0,0
+Mavtha Cafeteria Amber,0,1,0,1,0,0
+Package Tour Unit,1,0,0,1,100,0
